@@ -2,7 +2,7 @@
   "name": "alchemy_mock",
   "package": "alchemy-mock",
   "version": "1.0.0",
-  "title": "مكتبة alchemy_mock — مكتبة alchemy_mock للغة APL للغة APL",
+  "title": "مكتبة alchemy_mock للغة APL",
   "description": "مكتبة alchemy_mock للغة APL. كلمات عربية للغة APL تلف حزمة alchemy_mock.",
   "entry": "alchemy_mock_funcs.py",
   "license": "PSF-2.0",
